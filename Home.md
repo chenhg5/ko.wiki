@@ -1,3 +1,3 @@
 # ko
 
-![架构](https://ws2.sinaimg.cn/large/0069RVTdly1ftzwul1y1bj31360sugp5.jpg)
+![架构](https://ws3.sinaimg.cn/large/0069RVTdly1ftzwwcb5gzj314w0v6juv.jpg)
